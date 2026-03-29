@@ -1,0 +1,5 @@
+{
+  "name": "AI Commerce Studio",
+  "description": "SaaS MVP for generating high-quality e-commerce scene images from product photos using Gemini Image models.",
+  "requestFramePermissions": []
+}
